@@ -94,4 +94,4 @@ The Acoustic Fire Extinguisher demonstrates an experimental approach to fire sup
 
 This project provides a foundation for exploring alternative fire-suppression technologies and further engineering improvements.
 
-**Note:** This is an experimental prototype and should not replace conventional fire extinguishers or certified fire-protection systems.
+
