@@ -1,0 +1,31 @@
+
+/*
+  ESP32 Continuous Frequency Generator
+  Frequency: 200 Hz
+  Output: GPIO 25
+  Amplifier: PAM8403
+*/
+
+const int AUDIO_PIN = 25;
+const int FREQUENCY = 50;
+const int PWM_RESOLUTION = 10;
+
+void setup() {
+  Serial.begin(115200);
+  delay(1000);
+
+  if (ledcAttach(AUDIO_PIN, FREQUENCY, PWM_RESOLUTION)) {
+
+    ledcWriteTone(AUDIO_PIN, FREQUENCY);
+
+    Serial.println("200 Hz Signal Started");
+    Serial.println("Running continuously...");
+  }
+  else {
+    Serial.println("LEDC initialization failed!");
+  }
+}
+
+void loop() {
+  // 200 Hz continues until the ESP32 is reset or powered off.
+}
