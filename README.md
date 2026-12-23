@@ -18,4 +18,4 @@ The project can be improved by increasing its effectiveness, developing a suitab
 
 Conclusion:
 
-The Acoustic Fire Extinguisher demonstrates how sound waves and electronic technology can be combined to explore alternative fire-suppression methods. It is an experimental approach with potential for further research and development.
+The Acoustic Fire Extinguisher demonstrates how sound waves and electronic technology can be combined to explore alternative fire-suppression methods. It is an experimental approach with potential for further research and development .
